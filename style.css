@@ -1221,9 +1221,9 @@ button:focus-visible {
 
 .service-card:hover,
 .service-card:focus-within {
-    border-color: rgb(78 130 178 / 32%);
-    background: #f3f8fc;
-    box-shadow: 0 12px 30px rgb(29 70 110 / 9%);
+    border-color: var(--teal);
+    background: rgb(226 184 63 / 10%);
+    box-shadow: 0 12px 30px rgb(29 70 110 / 9%), 0 0 0 2px rgb(226 184 63 / 18%);
     transform: translateY(-5px);
 }
 
@@ -1289,14 +1289,18 @@ button:focus-visible {
     transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
 
-.faq-item[open] {
-    border-color: rgb(78 130 178 / 45%);
-    background: #f3f8fc;
-    box-shadow: 0 10px 24px rgb(22 42 74 / 7%);
+.faq-item[open],
+.faq-item:focus-within {
+    border-color: var(--teal);
+    background: rgb(226 184 63 / 10%);
+    box-shadow: 0 10px 24px rgb(22 42 74 / 7%), 0 0 0 2px rgb(226 184 63 / 18%);
     transform: translateY(-2px) scale(1.005);
 }
 
 .faq-item:not([open]):hover {
+    border-color: var(--teal);
+    background: rgb(226 184 63 / 10%);
+    box-shadow: 0 0 0 2px rgb(226 184 63 / 18%);
     transform: translateY(-1px) scale(1.005);
 }
 
@@ -1588,7 +1592,8 @@ button:focus-visible {
         transition: none;
     }
 
-    .faq-item:not([open]):hover {
+    .faq-item:not([open]):hover,
+    .faq-item:focus-within {
         transform: none;
     }
 
@@ -2558,8 +2563,8 @@ button:focus-visible {
 
 .dashboard-tab:hover,
 .dashboard-tab[aria-pressed="true"] {
-    border-color: #dce6ee;
-    background: var(--white);
+    border-color: var(--teal);
+    background: rgb(226 184 63 / 14%);
     color: var(--navy);
 }
 
@@ -2862,7 +2867,7 @@ button:focus-visible {
     font: inherit;
     font-size: clamp(0.9rem, 1.1vw, 1.05rem);
     font-weight: 700;
-    transition: border-color 160ms ease, color 160ms ease;
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
 }
 
 .about-tab svg {
@@ -2877,14 +2882,17 @@ button:focus-visible {
 }
 
 .about-tab[aria-selected="true"] {
-    border-color: rgb(78 130 178 / 32%);
+    border-color: rgb(226 184 63 / 55%);
     border-bottom-color: var(--teal);
-    background: #edf5fb;
+    background: rgb(226 184 63 / 12%);
     color: var(--navy);
 }
 
 .about-tab:hover,
 .about-tab:focus-visible {
+    border-color: var(--teal);
+    border-bottom-color: var(--teal);
+    background: rgb(226 184 63 / 12%);
     color: var(--navy);
 }
 
@@ -2897,9 +2905,10 @@ button:focus-visible {
     min-height: 0;
     margin: 0 auto;
     padding: clamp(1.4rem, 3vw, 2rem);
-    border: 1px solid rgb(29 70 110 / 12%);
+    border: 1px solid rgb(226 184 63 / 55%);
+    border-bottom-width: 3px;
     border-radius: 16px;
-    background: rgb(255 254 250 / 92%);
+    background: rgb(226 184 63 / 8%);
     box-shadow: var(--surface-shadow);
 }
 
